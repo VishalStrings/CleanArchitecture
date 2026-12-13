@@ -13,9 +13,24 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CleanArchitecture.Infrastru
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CleanArchitecture.UI.MVC", "CleanArchitecture.UI.MVC", "{44B90F66-EAF2-4F82-BCFC-EF710496E87B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitecture.MVC", "CleanArchitecture.MVC\CleanArchitecture.MVC.csproj", "{1FEA0FCA-12DD-4A57-A1BA-722A959FD4FF}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FEA0FCA-12DD-4A57-A1BA-722A959FD4FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FEA0FCA-12DD-4A57-A1BA-722A959FD4FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FEA0FCA-12DD-4A57-A1BA-722A959FD4FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FEA0FCA-12DD-4A57-A1BA-722A959FD4FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1FEA0FCA-12DD-4A57-A1BA-722A959FD4FF} = {44B90F66-EAF2-4F82-BCFC-EF710496E87B}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {881A0AFE-C1FE-4DEC-836B-A24C2180B457}
